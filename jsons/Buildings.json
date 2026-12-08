@@ -368,7 +368,7 @@
 		"cost": 40,
 		"maintenance": 1,
 		"requiredTech": "Pottery",
-		"uniques": ["Hidden when religion is disabled", "Unsellable <with [Konstantin bonus]>"]
+		"uniques": ["Only available <when religion is enabled>", "Unsellable <with [Konstantin bonus]>"]
 	},
 {
 		"name": "Temple",
@@ -377,7 +377,7 @@
 		"maintenance": 2,
 		"hurryCostModifier": 25,
 		"requiredTech": "Philosophy",
-		"uniques": ["Hidden when religion is disabled", "Destroyed when the city is captured", "Unsellable <with [Konstantin bonus]>"]
+		"uniques": ["Only available <when religion is enabled>", "Destroyed when the city is captured", "Unsellable <with [Konstantin bonus]>"]
 	},
 {
   "name": "Unioning with Iron and Blood (Otto Von Bismarck)",
@@ -387,7 +387,7 @@
 [+20% Strength when fighting in Neutral Land]",
   "uniques": ["Unsellable", "Only available <without [Leader limit]>", "Provides [1] [Leader limit]",
   "Destroyed when the city is captured",
-  "Can spend Gold to annex or puppet a City-State that has been your ally for [7] turns.", "[+20]% Strength <when fighting in [Foreign Land] tiles>",
+  "Can spend Gold to annex or puppet a City-State that has been your Ally for [7] turns", "[+20]% Strength <when fighting in [Foreign Land] tiles>",
   "[-20]% Strength <when fighting in [Enemy Land] tiles>", "Triggers a global alert upon build start","Cannot be purchased"],
 },
 {
@@ -410,8 +410,8 @@
 	"name": "Barracks",
 	"hurryCostModifier": 25,
 	"maintenance": 1,
-	"uniques": ["New [Military] units start with [15] Experience [in this city]", "Destroyed when the city is captured",
-        "New [Military] units start with [10] Experience [in this city] <with [Germany bonus]>"],
+	"uniques": ["New [Military] units start with [15] XP [in this city]", "Destroyed when the city is captured",
+        "New [Military] units start with [10] XP [in this city] <with [Germany bonus]>"],
 	"requiredTech": "Bronze Working"
 	},
 {
@@ -419,8 +419,8 @@
 	"hurryCostModifier": 25,
 	"maintenance": 1,
 	"requiredBuilding": "Barracks",
-	"uniques": ["New [Military] units start with [15] Experience [in this city]", "Destroyed when the city is captured",
-        "New [Military] units start with [10] Experience [in this city] <with [Germany bonus]>"],
+	"uniques": ["New [Military] units start with [15] XP [in this city]", "Destroyed when the city is captured",
+        "New [Military] units start with [10] XP [in this city] <with [Germany bonus]>"],
 	"requiredTech": "Steel"
 	},
 {
@@ -428,8 +428,8 @@
 	"hurryCostModifier": 0,
 	"maintenance": 1,
 	"requiredBuilding": "Armory",
-	"uniques": ["New [Military] units start with [15] Experience [in this city]", "Destroyed when the city is captured",
-        "New [Military] units start with [10] Experience [in this city] <with [Germany bonus]>"],
+	"uniques": ["New [Military] units start with [15] XP [in this city]", "Destroyed when the city is captured",
+        "New [Military] units start with [10] XP [in this city] <with [Germany bonus]>"],
 	"requiredTech": "Military Science"
 	},
 {
@@ -592,13 +592,13 @@
 [Military Water units gains the +30% Strength bonus for Military Land units within 2 tiles]",
   "uniques": ["Unsellable", "Only available <without [Leader limit]>", "Provides [1] [Leader limit]",
   "Destroyed when the city is captured", "[{Military} {Water}] units gain the [Denmark bonus] promotion",
-  "Gain [50] [Gold] <upon declaring war with a major Civilization> <before discovering [Bronze Working]>", "Gain [125] [Gold] <upon declaring war with a major Civilization> <before discovering [Iron Working]> <after discovering [Bronze Working]>",
-  "Gain [200] [Gold] <upon declaring war with a major Civilization> <before discovering [Steel]> <after discovering [Iron Working]>",
-  "Gain [275] [Gold] <upon declaring war with a major Civilization> <before discovering [Gunpowder]> <after discovering [Steel]>",
-  "Gain [350] [Gold] <upon declaring war with a major Civilization> <before discovering [Rifling]> <after discovering [Gunpowder]>",
-  "Gain [425] [Gold] <upon declaring war with a major Civilization> <before discovering [Replaceable Parts]> <after discovering [Rifling]>",
-  "Gain [500] [Gold] <upon declaring war with a major Civilization> <before discovering [Plastics]> <after discovering [Replaceable Parts]>",
-  "Gain [575] [Gold] <upon declaring war with a major Civilization> <after discovering [Mobile Tactics]>", "Triggers a global alert upon build start","Cannot be purchased"],
+  "Gain [50] [Gold] <upon declaring war on [Major] Civilizations> <before discovering [Bronze Working]>", "Gain [125] [Gold] <upon declaring war on [Major] Civilizations> <before discovering [Iron Working]> <after discovering [Bronze Working]>",
+  "Gain [200] [Gold] <upon declaring war on [Major] Civilizations> <before discovering [Steel]> <after discovering [Iron Working]>",
+  "Gain [275] [Gold] <upon declaring war on [Major] Civilizations> <before discovering [Gunpowder]> <after discovering [Steel]>",
+  "Gain [350] [Gold] <upon declaring war on [Major] Civilizations> <before discovering [Rifling]> <after discovering [Gunpowder]>",
+  "Gain [425] [Gold] <upon declaring war on [Major] Civilizations> <before discovering [Replaceable Parts]> <after discovering [Rifling]>",
+  "Gain [500] [Gold] <upon declaring war on [Major] Civilizations> <before discovering [Plastics]> <after discovering [Replaceable Parts]>",
+  "Gain [575] [Gold] <upon declaring war on [Major] Civilizations> <after discovering [Mobile Tactics]>", "Triggers a global alert upon build start","Cannot be purchased"],
 },
 {
   "name": "Sejren er vores (Ivar the Boneless)",
@@ -699,7 +699,7 @@
 [Inquisitors gives +5% to +25% strength to Military units within 4 to 0 tiles]",
   "uniques": ["Unsellable", "Only available <without [Leader limit]>", "Provides [1] [Leader limit]",
   "Destroyed when the city is captured", "Triggers the following global alert: [Spain's leader – Isabella]",
-  "[Inquisitor] units built [in all cities] can [Remove Foreign religions from your own cities] [1] extra times",
+  "All newly-trained [Inquisitor] units [in all cities] receive the [Spanish Inquisition bonus] promotion",
   "[Inquisitor] units gain the [Spain bonus] promotion", "Triggers a global alert upon build start","Cannot be purchased"],
 },
 {
@@ -734,7 +734,7 @@
   "replacementTextForUniques": "[Can construct second capital, to which all bonuses \"in capital\" will be applied and +1 [Production], [Science], [Culture], [Food], [Gold] in capitals per every era expect Ancient era]
 [-50% tile improvement construction time in all tiles with neighboring City center]",
   "uniques": ["Unsellable", "Only available <without [Leader limit]>", "Provides [1] [Leader limit]",
-  "Destroyed when the city is captured", "Provides [1] [Dido bonus]", "[-50]% tile improvement construction time <in [Land] tiles> <with [1] to [6] neighboring [City center] tiles>",
+  "Destroyed when the city is captured", "Provides [1] [Dido bonus]", "[-50]% construction time for [All] improvements <in [Land] tiles> <with [1] to [6] neighboring [City center] tiles>",
   "[+1 Culture, +1 Food, +1 Science, +1 Gold, +1 Production] [in capital] <starting from the [Classical era]>","[+1 Culture, +1 Food, +1 Science, +1 Gold, +1 Production] [in capital] <starting from the [Medieval era]>",
   "[+1 Culture, +1 Food, +1 Science, +1 Gold, +1 Production] [in capital] <starting from the [Renaissance era]>","[+1 Culture, +1 Food, +1 Science, +1 Gold, +1 Production] [in capital] <starting from the [Industrial era]>",
   "[+1 Culture, +1 Food, +1 Science, +1 Gold, +1 Production] [in capital] <starting from the [Atomic era]>","[+1 Culture, +1 Food, +1 Science, +1 Gold, +1 Production] [in capital] <starting from the [Information era]>",
@@ -787,7 +787,7 @@
 [+1 [Food] from Farm tiles with neighboring City center]",
   "uniques": ["Unsellable", "Only available <without [Leader limit]>", "Provides [1] [Leader limit]",
   "Destroyed when the city is captured", "Triggers the following global alert: [China's leader – Wu Zetian]", 
-  "[-50]% Food consumption by specialists [in all cities]", "[+25]% Unhappiness from [Specialists] [in all cities]",
+  "[-50]% Food consumption by [Specialists] [in all cities]", "[+25]% Unhappiness from [Specialists] [in all cities]",
   "[+1 Food] from every [Farm] <with [1] to [6] neighboring [City center] tiles>", "Triggers a global alert upon build start","Cannot be purchased"],
 },
 {
@@ -797,7 +797,7 @@
   "replacementTextForUniques": "[Workers can construct Chinese Wall (replaces Fort, +10% additionaly defensive bonus, Adjacent enemy units ending their turn take 12 damage)]
 [[-25]% tile improvement construction time]",
   "uniques": ["Unsellable", "Only available <without [Leader limit]>", "Provides [1] [Leader limit]",
-  "Destroyed when the city is captured", "Provides [1] [China bonus]", "[-25]% tile improvement construction time", "Triggers a global alert upon build start","Cannot be purchased"],
+  "Destroyed when the city is captured", "Provides [1] [China bonus]", "[-25]% construction time for [All] improvements", "Triggers a global alert upon build start","Cannot be purchased"],
 },
 // {
 //  "name": "Lijia (Yongle)",
@@ -840,7 +840,7 @@
   "[+1 Science] from [Landmark] tiles [in all cities] <with [1] to [6] neighboring [City center] tiles>","[+1 Science] from [Customs house] tiles [in all cities] <with [1] to [6] neighboring [City center] tiles>",
   "[+1 Science] from [Holy site] tiles [in all cities] <with [1] to [6] neighboring [City center] tiles>","[+1 Science] from [Citadel] tiles [in all cities] <with [1] to [6] neighboring [City center] tiles>",
   "[+1 Science] from [Moai] tiles [in all cities] <with [1] to [6] neighboring [City center] tiles>","[+1 Science] from [Terrace farm] tiles [in all cities] <with [1] to [6] neighboring [City center] tiles>",
-  "[+1 Science] from  [Polder] tiles [in all cities] <with [1] to [6] neighboring [City center] tiles>","[+1 Science] from [City ruins] tiles [in all cities] <with [1] to [6] neighboring [City center] tiles>",
+  "[+1 Science] from [Polder] tiles [in all cities] <with [1] to [6] neighboring [City center] tiles>","[+1 Science] from [City ruins] tiles [in all cities] <with [1] to [6] neighboring [City center] tiles>",
   "[+20]% [Science] from every [National Wonder]", "[+20]% [Culture] from every [National Wonder]", "Triggers a global alert upon build start","Cannot be purchased"],
 },
 {
@@ -849,15 +849,15 @@
   "cost": 1,
   "replacementTextForUniques": "[Free Melee unit appears upon declaring war with a major Civilization]
 [+20% Strength for Military units in Jungle and Forest tiles]",
-  "uniques": ["Unsellable", "Only available <without [Leader limit]>", "Provides [1] [Leader limit]", "Free [Warrior] appears <upon declaring war with a major Civilization> <before discovering [Iron Working]>",
+  "uniques": ["Unsellable", "Only available <without [Leader limit]>", "Provides [1] [Leader limit]", "Free [Warrior] appears <upon declaring war on [Major] Civilizations> <before discovering [Iron Working]>",
   "Destroyed when the city is captured",
-  "Free [Swordsman] appears <upon declaring war with a major Civilization> <before discovering [Steel]> <after discovering [Iron Working]>",
-  "Free [Longswordsman] appears <upon declaring war with a major Civilization> <before discovering [Gunpowder]> <after discovering [Steel]>",
-  "Free [Musketman] appears <upon declaring war with a major Civilization> <before discovering [Rifling]> <after discovering [Gunpowder]>",
-  "Free [Rifleman] appears <upon declaring war with a major Civilization> <before discovering [Replaceable Parts]> <after discovering [Rifling]>",
-  "Free [Great War Infantry] appears <upon declaring war with a major Civilization> <before discovering [Plastics]> <after discovering [Replaceable Parts]>",
-  "Free [Infantry] appears <upon declaring war with a major Civilization> <before discovering [Mobile Tactics]> <after discovering [Plastics]>",
-  "Free [Mechanized Infantry] appears <upon declaring war with a major Civilization> <after discovering [Mobile Tactics]>", "[+20]% Strength <for [Military] units> <in [Jungle] tiles>",
+  "Free [Swordsman] appears <upon declaring war on [Major] Civilizations> <before discovering [Steel]> <after discovering [Iron Working]>",
+  "Free [Longswordsman] appears <upon declaring war on [Major] Civilizations> <before discovering [Gunpowder]> <after discovering [Steel]>",
+  "Free [Musketman] appears <upon declaring war on [Major] Civilizations> <before discovering [Rifling]> <after discovering [Gunpowder]>",
+  "Free [Rifleman] appears <upon declaring war on [Major] Civilizations> <before discovering [Replaceable Parts]> <after discovering [Rifling]>",
+  "Free [Great War Infantry] appears <upon declaring war on [Major] Civilizations> <before discovering [Plastics]> <after discovering [Replaceable Parts]>",
+  "Free [Infantry] appears <upon declaring war on [Major] Civilizations> <before discovering [Mobile Tactics]> <after discovering [Plastics]>",
+  "Free [Mechanized Infantry] appears <upon declaring war on [Major] Civilizations> <after discovering [Mobile Tactics]>", "[+20]% Strength <for [Military] units> <in [Jungle] tiles>",
   "[+20]% Strength <for [Military] units> <in [Forest] tiles>", "Triggers a global alert upon build start","Cannot be purchased"],
 },
 {
@@ -907,7 +907,7 @@
 	"gold": 2,
 	"specialistSlots": {"Merchant": 1},
 	"hurryCostModifier": 25,
-        "uniques": ["Unsellable <with [Kublai Khan bonus]>"]
+        "uniques": ["Unsellable <with [Kublai Khan bonus]>"],
 	"percentStatBonus": {"gold": 25},
 	"requiredTech": "Currency"
 	},
@@ -946,7 +946,7 @@
   "replacementTextForUniques": "[Empire enters a 5-turn Golden Age upon declaring war with a major Civilization]
 [2 XP gained from combat for Melee units]",
   "uniques": ["Unsellable", "Only available <without [Leader limit]>", "Provides [1] [Leader limit]",
-  "Destroyed when the city is captured", "Empire enters a [5]-turn Golden Age <upon declaring war with a major Civilization>",
+  "Destroyed when the city is captured", "Empire enters a [5]-turn Golden Age <upon declaring war on [Major] Civilizations>",
   "[2] XP gained from combat <for [Melee] units>", "Triggers a global alert upon build start","Cannot be purchased"]
 },
 {
@@ -956,7 +956,7 @@
   "replacementTextForUniques": "[Military Land units gains +50% Strength in Water tiles and may attack when embarked]
 [+1 [Happiness] in all cities on foreign continents]",
   "uniques": ["Unsellable", "Only available <without [Leader limit]>", "Provides [1] [Leader limit]",
-  "Destroyed when the city is captured", "[Military] units gain the [Polynesia bonus]", "[+1 Happiness] [in all cities] <on foreign continents>", 
+  "Destroyed when the city is captured", "[Military] units gain the [Polynesia bonus] promotion", "[+1 Happiness] [in all cities] <on foreign continents>", 
   "[+1 Happiness] [in all cities] <on foreign continents> <starting from the [Medieval era]>", "[+50]% Strength <for [{Military} {Land}] units> <in [Water] tiles>",
   "Triggers a global alert upon build start","Cannot be purchased"],
 },
@@ -1043,8 +1043,8 @@
   "[-40]% Culture cost of natural border growth [in all cities] <with [4] to [4] neighboring [Jungle] tiles>","[-50]% Culture cost of natural border growth [in all cities] <with [5] to [5] neighboring [Jungle] tiles>",
   "[-60]% Culture cost of natural border growth [in all cities] <with [6] to [6] neighboring [Jungle] tiles>", "[+1 Science] from every [Jungle] <with [1] to [6] neighboring [Forest] tiles>", 
   "[+1 Science] from every [Forest] <with [1] to [6] neighboring [Jungle] tiles>",
-  "[+1]% Culture cost of natural border growth [in all cities] <with [5] to [5] neighboring [Jungle] tiles> <if [Alhambra] is constructed> <after adopting [Tradition]>", 
-  "[+11]% Culture cost of natural border growth [in all cities] <with [6] to [6] neighboring [Jungle] tiles> <if [Alhambra] is constructed> <after adopting [Tradition]>",
+  "[+1]% Culture cost of natural border growth [in all cities] <if [Alhambra] is constructed> <after adopting [Tradition]> <with [5] to [5] neighboring [Jungle] tiles>", 
+  "[+11]% Culture cost of natural border growth [in all cities] <if [Alhambra] is constructed> <after adopting [Tradition]> <with [6] to [6] neighboring [Jungle] tiles>",
   "Triggers a global alert upon build start","Cannot be purchased"],
 },
 {
@@ -1243,7 +1243,7 @@
   "replacementTextForUniques": "[+20% Strength when fighting in tiles with neighboring Water tiles]
 [+40% Production when constructing Faith and Military buildings]",
   "uniques": ["Unsellable", "Only available <without [Leader limit]>", "Provides [1] [Leader limit]",
-  "Destroyed when the city is captured", "[+20]% Strength <when fighting in [Land] tiles> <with [1] to [6] neighboring [Water] tiles>"
+  "Destroyed when the city is captured", "[+20]% Strength <when fighting in [Land] tiles> <with [1] to [6] neighboring [Water] tiles>",
   "[+40]% Production when constructing [Faith] buildings [in all cities]", "[+40]% Production when constructing [Barracks] buildings [in all cities]",
   "[+40]% Production when constructing [Armory] buildings [in all cities]","[+40]% Production when constructing [Military Academy] buildings [in all cities]",
   "Triggers a global alert upon build start","Cannot be purchased"],
