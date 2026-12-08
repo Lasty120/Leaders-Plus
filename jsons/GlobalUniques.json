@@ -1,5 +1,10 @@
 {
   "name": "Global uniques",
-  "uniques": ["Triggers the following global alert: [Austria's Leader — Maria Theresa] <upon constructing [Landowning reforms (Maria Theresa)]>"
+  "uniques": [
+    "Triggers the following global alert: [Austria's Leader — Maria Theresa] <upon constructing [War of the Austrian Succession (Maria Theresa)]>",
+    "[+100]% City-State Influence degradation <upon declaring war on [Austria] Civilizations> <if [War of the Austrian Succession (Maria Theresa)] is constructed by anybody> <for [15] turns>",
+    "[-10]% [Gold] <upon declaring war on [Austria] Civilizations> <if [War of the Austrian Succession (Maria Theresa)] is constructed by anybody> <for [15] turns>",
+    "[+100]% City-State Influence degradation <upon being declared war on by [Austria] Civilizations> <for [Major] Civilizations> <if [War of the Austrian Succession (Maria Theresa)] is constructed by anybody> <for [5] turns>",
+    "[-10]% [Gold] <upon being declared war on by [Austria] Civilizations> <for [Major] Civilizations> <if [War of the Austrian Succession (Maria Theresa)] is constructed by anybody> <for [5] turns>"
   ]
 }
