@@ -117,11 +117,10 @@
   "name": "Founder of America (George Washington)",
   "uniqueTo": "America",
   "cost": 1,
-  "replacementTextForUniques": "[Can train and buy Minuteman upon entering the Renaissance era without Gunpowder]
-[-15% Production and Gold cost for Minuteman]
-[All Minutemen gain a free promotion removing Gold maintenance (persists on upgrade)]
-[Minutemen may found cities, but take 100 damage per turn on foreign continents]
-[+10% Strength for military units on your home continent (+10% Strength everywhere, -10% on foreign continents)]",
+  "replacementTextForUniques": "[Minuteman available upon entering the Renaissance era without Gunpowder, -15% Production and Gold cost]
+[All Minutemen receive a free promotion removing Gold maintenance (persists on upgrade)]
+[Minutemen can found cities on your home continent]
+[+10% Strength for military units on your home continent]",
   "uniques": ["Unsellable", "Only available <without [Leader limit]>", "Provides [1] [Leader limit]",
   "Provides [1] [Washington bonus]",
   "[+10]% Strength",
@@ -134,9 +133,9 @@
   "name": "Union Guardian (Abraham Lincoln)",
   "uniqueTo": "America",
   "cost": 1,
-  "replacementTextForUniques": "[-4 [Happiness] from each Luxury resource improved by Plantations]
+  "replacementTextForUniques": "[Receive no [Happiness] from Luxury resources improved by Plantations]
 [+5% [Production] and +1 [Happiness] from every Workshop, Windmill, and Factory]
-[Every 40 turns (40-50, 80-90 ... up to 480-490), a Golden Age during the 10-turn debate window grants a permanent Lincoln Term (max 2), each adding +5% [Production] and +1 [Happiness] from Workshops, Windmills, and Factories]",
+[Every 40 turns (from turn 40 to 480), a Golden Age within 10 turns grants a permanent Lincoln Term (max 2), each adding +5% [Production] and +1 [Happiness] from Workshops, Windmills, and Factories]",
   "uniques": ["Unsellable", "Only available <without [Leader limit]>", "Provides [1] [Leader limit]",
   "Provides [1] [Lincoln bonus]",
   "[-4 Happiness] [in capital] <with [Citrus]>",
@@ -314,9 +313,8 @@
   "name": "Roosevelt Corollary (Teddy Roosevelt)",
   "uniqueTo": "America",
   "cost": 1,
-  "replacementTextForUniques": "[Upon entering the Industrial era, gain 4 National Park quota]
-[Starting from the Modern era, cities may build a National Park district improvement (1 per city, cannot be placed on resources, Unpillagable)]
-[National Park works without population: +3 [Food], +3 [Happiness] (-1 per adjacent Mine/Quarry/Lumber mill, min 0), +1 [Science] and +1 [Culture] per adjacent Mountain/Forest/Lake or bordering River]",
+  "replacementTextForUniques": "[Starting from the Industrial era, gain 4 National Parks (1 per city, cannot be placed on resources, Unpillagable)]
+[National Park yields without population: +3 [Food], +3 [Happiness] (-1 per adjacent Mine, Quarry, or Lumber mill, min 0), +1 [Science] and +1 [Culture] per adjacent Mountain, Forest, Lake, or River]",
   "uniques": ["Unsellable", "Only available <without [Leader limit]>", "Provides [1] [Leader limit]",
   "Provides [1] [Roosevelt bonus]",
   "Provides [4] [National Park quota] <starting from the [Industrial era]>",
@@ -329,10 +327,11 @@
   "cost": 300,
   "uniques": [
     "Only available <with [Roosevelt bonus]>",
-    "Only available <starting from the [Modern era]>",
+    "Only available <starting from the [Industrial era]>",
     "Consumes [1] [National Park quota]",
     "Creates a [National Park] improvement on a specific tile",
-    "Destroyed when the city is captured"
+    "Destroyed when the city is captured",
+    "Will not be displayed in Civilopedia"
   ]
 },
 
@@ -1130,11 +1129,11 @@
   "name": "Freedom of Religion (William of Orange)",
   "uniqueTo": "The Netherlands",
   "cost": 1,
-  "replacementTextForUniques": "[+1 [Happiness] in all cities following a major religion]
-[+2 [Gold] in all cities connected to capital following a major religion (before founding a religion)]
-[Religious buildings give 2x [Gold] instead of [Faith] (including maintenance on Shrines and Temples)]
-[+6 [Faith] in capital starting from the Modern era (before founding a religion)]
-[Starting from the Renaissance era, may buy Cathedral, Monastery, Mosque, and Pagoda with [Gold] (1 per city, Faith purchases still allowed)]",
+  "replacementTextForUniques": "[+1 [Happiness] in every city following a religion]
+[+2 [Gold] in every city connected to the capital following a religion before founding a religion]
+[Religious buildings are maintenance-free and yield 2x [Gold] instead of [Faith]]
+[+6 [Faith] in the capital starting from the Modern era before founding a religion]
+[May buy one religion-unique building (Cathedral, Monastery, Mosque, Pagoda)  per city with [Gold] starting from the Renaissance era]",
   "uniques": ["Unsellable", "Only available <without [Leader limit]>", "Provides [1] [Leader limit]",
   "[+1 Happiness] [in all cities] <in cities with a [major] religion>",
   "[+2 Gold] [in all cities connected to capital] <in cities with a [major] religion> <before founding a religion>",
@@ -1284,8 +1283,7 @@
   "uniqueTo": "The Netherlands",
   "cost": 1,
   "replacementTextForUniques": "[Retain 100% of the happiness from a luxury after the last copy has been traded away]
-[Choose Land or Naval East India Company upon picking this leader]
-[Each improved Luxury on your territory with 0 copies in treasury grants 1 Jan Bonus: +2 [Gold] in capital and +5% unit Production up to 5, then +1 [Gold] and +2% Production from 6 to 10 (cap 10)]",
+[Every improved Luxury resource on your territory traded down to 0 yields +2 [Gold] in coastal/non-coastal cities and +5% Production for naval/land military units (depends on the chosen East India Company). After 5 traded luxuries, the bonus drops to +1 [Gold] and +3% Production for the chosen units, and stops scaling after 10]",
   "uniques": ["Unsellable", "Only available <without [Leader limit]>", "Provides [1] [Leader limit]",
   "Provides [1] [Coen bonus]",
   "Retain [100]% of the happiness from a luxury after the last copy has been traded away",
@@ -1310,47 +1308,57 @@
   "Provides [1] [Jan Bonus] <without [Crab]> <within [100] tiles of a [{Crab} {Fishing Boats} {Friendly Land}]>",
   "Provides [1] [Jan Bonus] <without [Salt]> <within [100] tiles of a [{Salt} {Mine} {Friendly Land}]>",
   "Provides [1] [Jan Bonus] <without [Truffles]> <within [100] tiles of a [{Truffles} {Camp} {Friendly Land}]>",
-  "[+2 Gold] [in capital] <when above [0] [Jan Bonus]>",
-  "[+2 Gold] [in capital] <when above [1] [Jan Bonus]>",
-  "[+2 Gold] [in capital] <when above [2] [Jan Bonus]>",
-  "[+2 Gold] [in capital] <when above [3] [Jan Bonus]>",
-  "[+2 Gold] [in capital] <when above [4] [Jan Bonus]>",
-  "[+1 Gold] [in capital] <when above [5] [Jan Bonus]>",
-  "[+1 Gold] [in capital] <when above [6] [Jan Bonus]>",
-  "[+1 Gold] [in capital] <when above [7] [Jan Bonus]>",
-  "[+1 Gold] [in capital] <when above [8] [Jan Bonus]>",
-  "[+1 Gold] [in capital] <when above [9] [Jan Bonus]>",
   "Destroyed when the city is captured", "Triggers a global alert upon build start", "Cannot be purchased"]
 },
 {
   "name": "Coen Land Branch",
   "cost": 1,
   "uniques": ["Unbuildable", "Cannot be purchased", "Unsellable", "Destroyed when the city is captured",
-  "[+5]% Production when constructing [Land] units [non-[Coastal]] <when above [0] [Jan Bonus]>",
-  "[+5]% Production when constructing [Land] units [non-[Coastal]] <when above [1] [Jan Bonus]>",
-  "[+5]% Production when constructing [Land] units [non-[Coastal]] <when above [2] [Jan Bonus]>",
-  "[+5]% Production when constructing [Land] units [non-[Coastal]] <when above [3] [Jan Bonus]>",
-  "[+5]% Production when constructing [Land] units [non-[Coastal]] <when above [4] [Jan Bonus]>",
-  "[+2]% Production when constructing [Land] units [non-[Coastal]] <when above [5] [Jan Bonus]>",
-  "[+2]% Production when constructing [Land] units [non-[Coastal]] <when above [6] [Jan Bonus]>",
-  "[+2]% Production when constructing [Land] units [non-[Coastal]] <when above [7] [Jan Bonus]>",
-  "[+2]% Production when constructing [Land] units [non-[Coastal]] <when above [8] [Jan Bonus]>",
-  "[+2]% Production when constructing [Land] units [non-[Coastal]] <when above [9] [Jan Bonus]>"]
+  "[+2 Gold] [non-[Coastal]] <when above [0] [Jan Bonus]>",
+  "[+2 Gold] [non-[Coastal]] <when above [1] [Jan Bonus]>",
+  "[+2 Gold] [non-[Coastal]] <when above [2] [Jan Bonus]>",
+  "[+2 Gold] [non-[Coastal]] <when above [3] [Jan Bonus]>",
+  "[+2 Gold] [non-[Coastal]] <when above [4] [Jan Bonus]>",
+  "[+1 Gold] [non-[Coastal]] <when above [5] [Jan Bonus]>",
+  "[+1 Gold] [non-[Coastal]] <when above [6] [Jan Bonus]>",
+  "[+1 Gold] [non-[Coastal]] <when above [7] [Jan Bonus]>",
+  "[+1 Gold] [non-[Coastal]] <when above [8] [Jan Bonus]>",
+  "[+1 Gold] [non-[Coastal]] <when above [9] [Jan Bonus]>",
+  "[+5]% Production when constructing [{Military} {Land}] units [non-[Coastal]] <when above [0] [Jan Bonus]>",
+  "[+5]% Production when constructing [{Military} {Land}] units [non-[Coastal]] <when above [1] [Jan Bonus]>",
+  "[+5]% Production when constructing [{Military} {Land}] units [non-[Coastal]] <when above [2] [Jan Bonus]>",
+  "[+5]% Production when constructing [{Military} {Land}] units [non-[Coastal]] <when above [3] [Jan Bonus]>",
+  "[+5]% Production when constructing [{Military} {Land}] units [non-[Coastal]] <when above [4] [Jan Bonus]>",
+  "[+3]% Production when constructing [{Military} {Land}] units [non-[Coastal]] <when above [5] [Jan Bonus]>",
+  "[+3]% Production when constructing [{Military} {Land}] units [non-[Coastal]] <when above [6] [Jan Bonus]>",
+  "[+3]% Production when constructing [{Military} {Land}] units [non-[Coastal]] <when above [7] [Jan Bonus]>",
+  "[+3]% Production when constructing [{Military} {Land}] units [non-[Coastal]] <when above [8] [Jan Bonus]>",
+  "[+3]% Production when constructing [{Military} {Land}] units [non-[Coastal]] <when above [9] [Jan Bonus]>"]
 },
 {
   "name": "Coen Navy Branch",
   "cost": 1,
   "uniques": ["Unbuildable", "Cannot be purchased", "Unsellable", "Destroyed when the city is captured",
-  "[+5]% Production when constructing [Water] units [in all coastal cities] <when above [0] [Jan Bonus]>",
-  "[+5]% Production when constructing [Water] units [in all coastal cities] <when above [1] [Jan Bonus]>",
-  "[+5]% Production when constructing [Water] units [in all coastal cities] <when above [2] [Jan Bonus]>",
-  "[+5]% Production when constructing [Water] units [in all coastal cities] <when above [3] [Jan Bonus]>",
-  "[+5]% Production when constructing [Water] units [in all coastal cities] <when above [4] [Jan Bonus]>",
-  "[+2]% Production when constructing [Water] units [in all coastal cities] <when above [5] [Jan Bonus]>",
-  "[+2]% Production when constructing [Water] units [in all coastal cities] <when above [6] [Jan Bonus]>",
-  "[+2]% Production when constructing [Water] units [in all coastal cities] <when above [7] [Jan Bonus]>",
-  "[+2]% Production when constructing [Water] units [in all coastal cities] <when above [8] [Jan Bonus]>",
-  "[+2]% Production when constructing [Water] units [in all coastal cities] <when above [9] [Jan Bonus]>"]
+  "[+2 Gold] [in all coastal cities] <when above [0] [Jan Bonus]>",
+  "[+2 Gold] [in all coastal cities] <when above [1] [Jan Bonus]>",
+  "[+2 Gold] [in all coastal cities] <when above [2] [Jan Bonus]>",
+  "[+2 Gold] [in all coastal cities] <when above [3] [Jan Bonus]>",
+  "[+2 Gold] [in all coastal cities] <when above [4] [Jan Bonus]>",
+  "[+1 Gold] [in all coastal cities] <when above [5] [Jan Bonus]>",
+  "[+1 Gold] [in all coastal cities] <when above [6] [Jan Bonus]>",
+  "[+1 Gold] [in all coastal cities] <when above [7] [Jan Bonus]>",
+  "[+1 Gold] [in all coastal cities] <when above [8] [Jan Bonus]>",
+  "[+1 Gold] [in all coastal cities] <when above [9] [Jan Bonus]>",
+  "[+5]% Production when constructing [{Military} {Water}] units [in all coastal cities] <when above [0] [Jan Bonus]>",
+  "[+5]% Production when constructing [{Military} {Water}] units [in all coastal cities] <when above [1] [Jan Bonus]>",
+  "[+5]% Production when constructing [{Military} {Water}] units [in all coastal cities] <when above [2] [Jan Bonus]>",
+  "[+5]% Production when constructing [{Military} {Water}] units [in all coastal cities] <when above [3] [Jan Bonus]>",
+  "[+5]% Production when constructing [{Military} {Water}] units [in all coastal cities] <when above [4] [Jan Bonus]>",
+  "[+3]% Production when constructing [{Military} {Water}] units [in all coastal cities] <when above [5] [Jan Bonus]>",
+  "[+3]% Production when constructing [{Military} {Water}] units [in all coastal cities] <when above [6] [Jan Bonus]>",
+  "[+3]% Production when constructing [{Military} {Water}] units [in all coastal cities] <when above [7] [Jan Bonus]>",
+  "[+3]% Production when constructing [{Military} {Water}] units [in all coastal cities] <when above [8] [Jan Bonus]>",
+  "[+3]% Production when constructing [{Military} {Water}] units [in all coastal cities] <when above [9] [Jan Bonus]>"]
 },
 {
   "name": "The Greatest Builder (Darius I)",
