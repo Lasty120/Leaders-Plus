@@ -31,4 +31,59 @@
 	"uniques": ["Great Improvement", "Removes removable features when built", "Pillaging this improvement yields approximately [+20 Gold]",
         "[+1 Culture, +1 Faith] for each adjacent [Farm] <with [Konstantin bonus]>"]
 	},
+{
+	"name": "Mine",
+	"terrainsCanBeBuiltOn": ["Hill"],
+	"production": 1,
+	"turnsToBuild": 7,
+	"techRequired": "Mining",
+	"uniques": [
+		"[+1 Production] <after discovering [Chemistry]>",
+		"Pillaging this improvement yields approximately [+20 Gold]",
+		"ParkPenalty"
+	],
+	"shortcutKey": "M"
+},
+{
+	"name": "Quarry",
+	"turnsToBuild": 8,
+	"techRequired": "Masonry",
+	"uniques": [
+		"[+1 Production] <after discovering [Chemistry]>",
+		"Can only be built to improve a resource",
+		"Pillaging this improvement yields approximately [+20 Gold]",
+		"ParkPenalty"
+	],
+	"shortcutKey": "Q"
+},
+{
+	"name": "Lumber mill",
+	"terrainsCanBeBuiltOn": ["Forest"],
+	"production": 1,
+	"turnsToBuild": 7,
+	"techRequired": "Construction",
+	"uniques": [
+		"[+1 Production] <after discovering [Scientific Theory]>",
+		"Pillaging this improvement yields approximately [+10 Gold]",
+		"ParkPenalty"
+	],
+	"shortcutKey": "L"
+},
+{
+	"name": "National Park",
+	"terrainsCanBeBuiltOn": ["Land", "Hill", "Forest", "Jungle", "Marsh"],
+	"food": 3,
+	"uniques": [
+		"Unpillagable",
+		"Cannot be built on [resource] tiles",
+		"Tile provides yield without assigned population",
+		"[+3 Happiness] <with [0] to [0] neighboring [ParkPenalty] tiles>",
+		"[+2 Happiness] <with [1] to [1] neighboring [ParkPenalty] tiles>",
+		"[+1 Happiness] <with [2] to [2] neighboring [ParkPenalty] tiles>",
+		"[+1 Science, +1 Culture] for each adjacent [Mountain]",
+		"[+1 Science, +1 Culture] for each adjacent [Forest]",
+		"[+1 Science, +1 Culture] for each adjacent [Lakes]",
+		"[+1 Science, +1 Culture] from [River] tiles"
+	]
+}
 ]

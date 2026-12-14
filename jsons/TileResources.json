@@ -88,5 +88,47 @@
         "name": "Carlos bonus",
 	"resourceType": "Bonus",
 	"uniques": ["Will not be displayed in Civilopedia"]
+},
+{
+	"name": "Washington bonus",
+	"resourceType": "Bonus",
+	"uniques": ["Will not be displayed in Civilopedia"]
+},
+{
+	"name": "Lincoln bonus",
+	"resourceType": "Bonus",
+	"uniques": ["Will not be displayed in Civilopedia"]
+},
+{
+	"name": "National Park quota",
+	"resourceType": "Strategic",
+	"uniques": [
+		"Not shown on world screen <without [Roosevelt bonus]>",
+		"Not shown on world screen <before the [Industrial era]>",
+		"Will not be displayed in Civilopedia <without [Roosevelt bonus]>"
+	]
+},
+{
+	"name": "Religion building limit",
+	"resourceType": "Bonus",
+	"uniques": ["City-level resource", "Will not be displayed in Civilopedia"]
+},
+{
+	"name": "Wilhelmina bonus",
+	"resourceType": "Bonus",
+	"uniques": ["Will not be displayed in Civilopedia"]
+},
+{
+	"name": "Coen bonus",
+	"resourceType": "Bonus",
+	"uniques": ["Will not be displayed in Civilopedia"]
+},
+{
+	"name": "Jan Bonus",
+	"resourceType": "Strategic",
+	"uniques": [
+		"Not shown on world screen <without [Coen bonus]>",
+		"Will not be displayed in Civilopedia <without [Coen bonus]>"
+	]
 }
 ]

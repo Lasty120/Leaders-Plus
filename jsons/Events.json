@@ -1,0 +1,31 @@
+[
+  {
+    "name": "Roosevelt National Parks Info",
+    "text": "A National Park quota counter has been added to the top bar (4 quota starting in the Industrial era). Each National Park built consumes 1 quota.",
+    "civilopediaText": [
+      {"extraImage": "ResourceExample", "imageSize": 100}
+    ],
+    "choices": [
+      {
+        "text": "Understood"
+      }
+    ]
+  },
+  {
+    "name": "Jan Coen East India Company",
+    "text": "Choose the specialization of the Dutch East India Company. The Jan Bonus counter in the top bar tracks worked improved Luxuries in your borders with 0 copies in treasury: +2 Gold and +5% unit Production each up to 5, then +1 Gold and +2% Production from 6 to 10 (cap 10).",
+    "civilopediaText": [
+      {"extraImage": "ResourceExample", "imageSize": 100}
+    ],
+    "choices": [
+      {
+        "text": "Land East India Company (+Production for Land units in non-coastal cities)",
+        "uniques": ["Gain a free [Coen Land Branch] [in capital]"]
+      },
+      {
+        "text": "Naval East India Company (+Production for Water units in coastal cities)",
+        "uniques": ["Gain a free [Coen Navy Branch] [in capital]"]
+      }
+    ]
+  }
+]

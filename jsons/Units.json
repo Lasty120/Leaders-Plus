@@ -96,4 +96,26 @@
         "Great Person - [Production]", "Unbuildable", "Uncapturable"],
 	"movement": 2
 	},
+{
+	"name": "Minuteman",
+	"unitType": "Gunpowder",
+	"replaces": "Musketman",
+	"uniqueTo": "America",
+	"movement": 2,
+	"strength": 24,
+	"cost": 150,
+	"upgradesTo": "Rifleman",
+	"obsoleteTech": "Rifling",
+	"promotions": ["Drill I"],
+	"uniques": [
+		"Ignores terrain cost",
+		"Only available <starting from the [Renaissance era]>",
+		"Unavailable <before discovering [Gunpowder]> <without [Washington bonus]>",
+		"[-15]% production cost <with [Washington bonus]>",
+		"Founds a new city <by consuming this unit> <with [Washington bonus]>",
+		"[This Unit] takes [100] damage <upon ending a turn in a [Land] tile> <on foreign continents> <with [Washington bonus]>",
+		"[This Unit] takes [100] damage <upon turn start> <in [Land] tiles> <on foreign continents> <with [Washington bonus]>"
+	],
+	"attackSound": "shot"
+}
 ]

@@ -98,4 +98,8 @@
   "name": "Carlos Social policy",
   "uniques": ["Will not be displayed in Civilopedia", "Free Social Policy"]
 },
+{
+  "name": "Minuteman Reserve",
+  "uniques": ["[-100]% maintenance costs", "Will not be displayed in Civilopedia"]
+}
 ]
