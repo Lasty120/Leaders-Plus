@@ -27,7 +27,7 @@
   "name": "Iron and Golden King (Otakar II)",
   "uniqueTo": "Austria",
   "cost": 1,
-  "replacementTextForUniques": "[City-States annexed via Diplomatic Marriage or conquered provide +20 [Faith]]
+  "replacementTextForUniques": "[City-States annexed via Diplomatic Marriage or conquered provide +12 [Faith]]
 [All Renaissance, Industrial and Modern era units may be bought with [Faith] for 2x Production cost (4x starting from the Modern era)]",
   "uniques": ["Unsellable", "Only available <without [Leader limit]>", "Provides [1] [Leader limit]",
   "May buy [Renaissance era] units with [Faith] for [2] times their normal Production cost <before the [Modern era]>",
@@ -45,7 +45,7 @@
   "Only available <for [City-States] Civilizations>",
   "Only available <if [Iron and Golden King (Otakar II)] is constructed by anybody>",
   "Never destroyed when the city is captured",
-  "[+20 Faith] [in this city] <for [Austria] Civilizations>",
+  "[+12 Faith] [in this city] <for [Austria] Civilizations>",
   "Unsellable", "Cannot be purchased", "Will not be displayed in Civilopedia"]
 },
 {
@@ -313,11 +313,15 @@
   "name": "Roosevelt Corollary (Teddy Roosevelt)",
   "uniqueTo": "America",
   "cost": 1,
-  "replacementTextForUniques": "[Starting from the Industrial era, gain 4 National Parks (1 per city, cannot be placed on resources, Unpillagable)]
-[National Park yields without population: +3 [Food], +3 [Happiness] (-1 per adjacent Mine, Quarry, or Lumber mill, min 0), +1 [Science] and +1 [Culture] per adjacent Mountain, Forest, Lake, or River]",
+  "replacementTextForUniques": "[Gain +1 National Park quota in the Classical, Medieval, Renaissance, and Industrial eras (up to 4 total)]
+[Starting from the Industrial era, cities may build National Parks (1 per city, cannot be placed on resources, Unpillagable)]
+[National Park yields all tile stats without population: +3 [Food], +3 [Happiness] (-1 per adjacent Mine, Quarry, or Lumber mill, min 0), +1 [Science] and +1 [Culture] per adjacent Mountain, Forest, Lake, or River]",
   "uniques": ["Unsellable", "Only available <without [Leader limit]>", "Provides [1] [Leader limit]",
   "Provides [1] [Roosevelt bonus]",
-  "Provides [4] [National Park quota] <starting from the [Industrial era]>",
+  "Provides [1] [National Park quota] <starting from the [Classical era]>",
+  "Provides [1] [National Park quota] <starting from the [Medieval era]>",
+  "Provides [1] [National Park quota] <starting from the [Renaissance era]>",
+  "Provides [1] [National Park quota] <starting from the [Industrial era]>",
   "Triggers a [Roosevelt National Parks Info] event <upon constructing [Roosevelt Corollary (Teddy Roosevelt)]>",
   "Destroyed when the city is captured", "Triggers a global alert upon build start", "Cannot be purchased"],
 },
@@ -1241,13 +1245,9 @@
   "uniqueTo": "The Netherlands",
   "cost": 1,
   "replacementTextForUniques": "[Every building providing Specialist slots gains +1 slot]
-[+1 [Gold] from every specialist]
-[+25% Great Person generation in cities with 10+ Population]
 [Upon losing a city, Resistance activates for 5 turns: +100% Production towards units, +1 Movement and +25% Strength in Friendly Land]",
   "uniques": ["Unsellable", "Only available <without [Leader limit]>", "Provides [1] [Leader limit]",
   "Provides [1] [Wilhelmina bonus]",
-  "[+1 Gold] from every specialist [in all cities]",
-  "[+25]% Great Person generation [in all cities] <in cities with at least [10] [Population]>",
   "[+100]% Production when constructing [All] units [in all cities] <upon losing a city> <for [5] turns>",
   "[+1] Movement <in [Friendly Land] tiles> <upon losing a city> <for [5] turns> <Suppress warning [*contains a conditional on a unit movement unique*]>",
   "[+25]% Strength <when fighting in [Friendly Land] tiles> <upon losing a city> <for [5] turns>",
@@ -1335,11 +1335,9 @@
   "name": "Dutch East India Company (Jan Pieterszoon Coen)",
   "uniqueTo": "The Netherlands",
   "cost": 1,
-  "replacementTextForUniques": "[Retain 100% of the happiness from a luxury after the last copy has been traded away]
-[Every improved Luxury resource on your territory traded down to 0 yields +2 [Gold] in coastal/non-coastal cities and +5% Production for naval/land military units (depends on the chosen East India Company). After 5 traded luxuries, the bonus drops to +1 [Gold] and +3% Production for the chosen units, and stops scaling after 10]",
+  "replacementTextForUniques": "[Every improved Luxury resource on your territory traded down to 0 yields +2 [Gold] in coastal/non-coastal cities and +5% Production for naval/land military units (depends on the chosen East India Company). After 5 traded luxuries, the bonus drops to +1 [Gold] and +3% Production for the chosen units, and stops scaling after 10]",
   "uniques": ["Unsellable", "Only available <without [Leader limit]>", "Provides [1] [Leader limit]",
   "Provides [1] [Coen bonus]",
-  "Retain [100]% of the happiness from a luxury after the last copy has been traded away",
   "Triggers a [Jan Coen East India Company] event <upon constructing [Dutch East India Company (Jan Pieterszoon Coen)]>",
   "Provides [1] [Jan Bonus] <without [Furs]> <within [100] tiles of a [{Furs} {Camp} {Friendly Land}]>",
   "Provides [1] [Jan Bonus] <without [Cotton]> <within [100] tiles of a [{Cotton} {Plantation} {Friendly Land}]>",
