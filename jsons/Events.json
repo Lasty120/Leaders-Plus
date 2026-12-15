@@ -1,7 +1,7 @@
 [
   {
     "name": "Roosevelt National Parks Info",
-    "text": "A National Park quota counter has been added to the top bar (4 quota starting in the Industrial era). Each National Park built consumes 1 quota.",
+    "text": "A National Park quota counter has been added to the top bar (+1 quota in Classical, Medieval, Renaissance, and Industrial eras). Each National Park built consumes 1 quota.",
     "civilopediaText": [
       {"extraImage": "ресурсЭкземпел", "imageSize": 100}
     ],
