@@ -18,11 +18,10 @@
 {
 	"name": "Theattre",
 	"terrainsCanBeBuiltOn": ["Land"],
-	"culture": 2,
-        "happiness": 3,
+	"culture": 3,
+	"happiness": 2,
 	"uniques": ["Great Improvement", "Removes removable features when built", "Pillaging this improvement yields approximately [+20 Gold]",
-        "Only available <with [Elizabeth bonus]>", "[+3 Happiness] <with [1] to [6] neighboring [City center] tiles>", 
-        "[+2 Culture] <with [1] to [6] neighboring [City center] tiles>"]
+        "Only available <with [Elizabeth bonus]>"]
 	},
 {
 	"name": "Holy site",
@@ -70,7 +69,7 @@
 	"shortcutKey": "L"
 },
 {
-	"name": "National Park",
+	"name": "National Park Improvement",
 	"terrainsCanBeBuiltOn": ["Land", "Hill", "Forest", "Jungle", "Marsh"],
 	"food": 3,
 	"uniques": [

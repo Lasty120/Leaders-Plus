@@ -329,68 +329,121 @@
     "Only available <with [Roosevelt bonus]>",
     "Only available <starting from the [Industrial era]>",
     "Consumes [1] [National Park quota]",
-    "Creates a [National Park] improvement on a specific tile",
+    "Creates a [National Park Improvement] improvement on a specific tile",
     "Destroyed when the city is captured",
     "Will not be displayed in Civilopedia"
   ]
 },
 
-// {
-//  "name": "Rise of the Fine Arts (Elizabeth)",
-//  "uniqueTo": "England",
-//  "cost": 1,
-//  "replacementTextForUniques": "[Unique Unit - Great Actor. Can instantly construct Theatre (+3 [Happiness], +2 [Culture], effect is doubled with neighboring City center tiles) and start Golden Age. Points of this Great People gains for 2 from [Happiness] buildings and for 1 from [Culture] buildings]
-// [+10% [Culture] from all [Happiness] buildings]",
-//  "uniques": ["Unsellable", "Only available <without [Leader limit]>", "Provides [1] [Leader limit]",
-//  "[+10]% [Culture] from every [Colosseum]", "Provides [1] [Elizabeth bonus]",
-//  "[+10]% [Culture] from every [Theatre]", "[+10]% [Culture] from every [Stadium]",
-//  "Destroyed when the city is captured", "Triggers a global alert upon build start","Cannot be purchased"],
-// },
-
 {
-  "name": "Pax Britannica (Victoria)",
+  "name": "Rise of the Fine Arts (Elizabeth)",
   "uniqueTo": "England",
   "cost": 1,
-  "replacementTextForUniques": "[Provides a free Melee unit in cities on foreign continents] 
-[Provides a free Melee Water in all cities with a Harbor]",
+  "replacementTextForUniques": "[Unique Unit: Great Actor (points from [Happiness] and [Culture] buildings), can start a Golden Age or build Theatre (+2 [Happiness], +3 [Culture])]
+[+25% Great Person generation in all cities]
+[Cities with an adjacent Theatre spawn a free ranged military unit every 35 turns (naval in coastal cities, land in inland cities)]",
   "uniques": ["Unsellable", "Only available <without [Leader limit]>", "Provides [1] [Leader limit]",
+  "Provides [1] [Elizabeth bonus]",
+  "[+25]% Great Person generation [in all cities]",
+  "Destroyed when the city is captured", "Triggers a global alert upon build start", "Cannot be purchased"]
+},
+{
+  "name": "Elizabeth Theatre Spirit",
+  "cost": 1,
+  "uniques": [
+    "Automatically built in all cities where it is buildable",
+    "Only available <with [Elizabeth bonus]>",
+    "Only available <with [1] to [6] neighboring [Theattre] tiles>",
+    "Unbuildable", "Cannot be purchased", "Unsellable", "Will not be displayed in Civilopedia", "Destroyed when the city is captured",
+    "Free [Trireme] appears <in [Coastal] cities> <upon turn start> <every [35] turns> <before discovering [Compass]>",
+    "Free [Galleass] appears <in [Coastal] cities> <upon turn start> <every [35] turns> <after discovering [Compass]> <before discovering [Navigation]>",
+    "Free [Frigate] appears <in [Coastal] cities> <upon turn start> <every [35] turns> <after discovering [Navigation]> <before discovering [Electronics]>",
+    "Free [Battleship] appears <in [Coastal] cities> <upon turn start> <every [35] turns> <after discovering [Electronics]>",
+    "Free [Archer] appears <in [non-[Coastal]] cities> <upon turn start> <every [35] turns> <before discovering [Construction]>",
+    "Free [Composite Bowman] appears <in [non-[Coastal]] cities> <upon turn start> <every [35] turns> <after discovering [Construction]> <before discovering [Machinery]>",
+    "Free [Crossbowman] appears <in [non-[Coastal]] cities> <upon turn start> <every [35] turns> <after discovering [Machinery]> <before discovering [Industrialization]>",
+    "Free [Gatling Gun] appears <in [non-[Coastal]] cities> <upon turn start> <every [35] turns> <after discovering [Industrialization]> <before discovering [Ballistics]>",
+    "Free [Machine Gun] appears <in [non-[Coastal]] cities> <upon turn start> <every [35] turns> <after discovering [Ballistics]>"
+  ]
+},
+{
+  "name": "Divide and Rule (Victoria)",
+  "uniqueTo": "England",
+  "cost": 1,
+  "replacementTextForUniques": "[Cities on foreign continents gain +2 [Happiness], a free Melee unit upon founding, and +100% Production towards Harbor]
+[+10% Strength for Naval military units in Friendly Land]
+[On foreign continents, tile improvements adjacent to a City center yield at most 1 of any stat until discovering Radio]",
+  "uniques": ["Unsellable", "Only available <without [Leader limit]>", "Provides [1] [Leader limit]",
+  "[+2 Happiness] [in all cities] <on foreign continents>",
+  "[+100]% Production when constructing [Harbor] buildings [in all cities] <on foreign continents>",
+  "[+10]% Strength <for [{Water} {Military}] units> <when fighting in [Friendly Land] tiles>",
   "Free [Warrior] appears <upon founding a city> <on foreign continents> <before discovering [Iron Working]>",
-  "Gain a free [Free Water unit] [in capital] <in cities with a [Harbor]>", "Free [Trireme] appears <upon constructing [Free Water unitt]> <after discovering [Sailing]> <before discovering [Astronomy]>",
-  "Free [Caravel] appears <upon constructing [Free Water unitt]> <after discovering [Astronomy]> <before discovering [Navigation]>", 
-  "Free [Privateer] appears <upon constructing [Free Water unitt]> <after discovering [Navigation]> <before discovering [Steam Power]>", 
-  "Free [Ironclad] appears <upon constructing [Free Water unitt]> <after discovering [Steam Power]> <before discovering [Combustion]>", 
-  "Free [Destroyer] appears <upon constructing [Free Water unitt]> <after discovering [Combustion]>",
   "Free [Swordsman] appears <upon founding a city> <on foreign continents> <before discovering [Steel]> <after discovering [Iron Working]>",
   "Free [Longswordsman] appears <upon founding a city> <on foreign continents> <before discovering [Gunpowder]> <after discovering [Steel]>",
   "Free [Musketman] appears <upon founding a city> <on foreign continents> <before discovering [Rifling]> <after discovering [Gunpowder]>",
   "Free [Rifleman] appears <upon founding a city> <on foreign continents> <before discovering [Replaceable Parts]> <after discovering [Rifling]>",
   "Free [Great War Infantry] appears <upon founding a city> <on foreign continents> <before discovering [Plastics]> <after discovering [Replaceable Parts]>",
   "Free [Infantry] appears <upon founding a city> <on foreign continents> <before discovering [Mobile Tactics]> <after discovering [Plastics]>",
-  "Free [Mechanized Infantry] appears <upon founding a city> <on foreign continents> <after discovering [Mobile Tactics]>", "Destroyed when the city is captured",
-  "Triggers a global alert upon build start","Cannot be purchased"],
-},
-  {
-  "name": "Free Water unitt",
-  "cost": 1,
-  "uniques": ["Unbuildable", "Cannot be purchased",
-  "Will not be displayed in Civilopedia", "Unsellable", "Destroyed when the city is captured"]
-},
-{
-  "name": "Free Water unit",
-  "cost": 1,
-  "uniques": ["Unbuildable", "Cannot be purchased",
-  "Will not be displayed in Civilopedia", "Unsellable", "Provides a [Free Water unitt] in your first [999] cities for free",
-  "Destroyed when the city is captured"]
+  "Free [Mechanized Infantry] appears <upon founding a city> <on foreign continents> <after discovering [Mobile Tactics]>",
+  "[-1 Food] from [Farm] tiles [in all cities] <on foreign continents> <with [1] to [6] neighboring [City center] tiles> <in [Fresh Water] tiles> <after discovering [Civil Service]> <before discovering [Radio]>",
+  "[-1 Food] from [Farm] tiles [in all cities] <on foreign continents> <with [1] to [6] neighboring [City center] tiles> <in tiles without [Fresh Water]> <after discovering [Fertilizer]> <before discovering [Radio]>",
+  "[-1 Production] from [Mine] tiles [in all cities] <on foreign continents> <with [1] to [6] neighboring [City center] tiles> <after discovering [Chemistry]> <before discovering [Radio]>",
+  "[-1 Production] from [Quarry] tiles [in all cities] <on foreign continents> <with [1] to [6] neighboring [City center] tiles> <after discovering [Chemistry]> <before discovering [Radio]>",
+  "[-1 Production] from [Lumber mill] tiles [in all cities] <on foreign continents> <with [1] to [6] neighboring [City center] tiles> <after discovering [Scientific Theory]> <before discovering [Radio]>",
+  "[-1 Gold] from [Trading post] tiles [in all cities] <on foreign continents> <with [1] to [6] neighboring [City center] tiles> <after discovering [Economics]> <before discovering [Radio]>",
+  "[-1 Gold] from [Camp] tiles [in all cities] <on foreign continents> <with [1] to [6] neighboring [City center] tiles> <after discovering [Economics]> <before discovering [Radio]>",
+  "[-1 Food] from [Pasture] tiles [in all cities] <on foreign continents> <with [1] to [6] neighboring [City center] tiles> <after discovering [Fertilizer]> <before discovering [Radio]>",
+  "Destroyed when the city is captured", "Triggers a global alert upon build start", "Cannot be purchased"]
 },
 {
   "name": "Workshop of the World (Winston Churchill)",
   "uniqueTo": "England",
   "cost": 1,
-  "replacementTextForUniques": "[Great Engineers do not spend a life to construct a Manufactory. Great Engineer is earned 25% slower]
-[Workers can instantly build Fort. +1 [Production] from every Fort]",
+  "replacementTextForUniques": "[Production buildings from Workshop onward in coastal cities gain +1 Engineer slot]
+[Engineers generate 2x Unhappiness and ignore Freedom policies reducing specialist Unhappiness and Food consumption]
+[Great Engineers can construct a Manufactory once without consuming themselves]",
   "uniques": ["Unsellable", "Only available <without [Leader limit]>", "Provides [1] [Leader limit]",
-  "Destroyed when the city is captured", "Provides [1] [Churchill bonus]", "[Great Engineer] is earned [-25]% faster",
-  "[+1 Production] from [Fort] tiles [in all cities]", "Triggers a global alert upon build start","Cannot be purchased"],
+  "Provides [1] [Churchill bonus]",
+  "[+100]% Unhappiness from [Engineer] [in all cities]",
+  "[+50]% Unhappiness from [Engineer] [in all cities] <after adopting [Universal Suffrage]>",
+  "[+50]% Food consumption by [Engineer] [in all cities] <after adopting [Civil Society]>",
+  "Destroyed when the city is captured", "Triggers a global alert upon build start", "Cannot be purchased"]
+},
+{
+  "name": "Churchill Workshop",
+  "cost": 1,
+  "specialistSlots": {"Engineer": 1},
+  "uniques": ["Automatically built in all cities where it is buildable", "Only available <with [Churchill bonus]>", "Only available <in [Coastal] cities>", "Only available <in cities with a [Workshop]>", "Destroyed when the city is captured", "Unsellable", "Cannot be purchased", "Will not be displayed in Civilopedia"]
+},
+{
+  "name": "Churchill Windmill",
+  "cost": 1,
+  "specialistSlots": {"Engineer": 1},
+  "uniques": ["Automatically built in all cities where it is buildable", "Only available <with [Churchill bonus]>", "Only available <in [Coastal] cities>", "Only available <in cities with a [Windmill]>", "Destroyed when the city is captured", "Unsellable", "Cannot be purchased", "Will not be displayed in Civilopedia"]
+},
+{
+  "name": "Churchill Factory",
+  "cost": 1,
+  "specialistSlots": {"Engineer": 1},
+  "uniques": ["Automatically built in all cities where it is buildable", "Only available <with [Churchill bonus]>", "Only available <in [Coastal] cities>", "Only available <in cities with a [Factory]>", "Destroyed when the city is captured", "Unsellable", "Cannot be purchased", "Will not be displayed in Civilopedia"]
+},
+{
+  "name": "Churchill Hydro Plant",
+  "cost": 1,
+  "specialistSlots": {"Engineer": 1},
+  "uniques": ["Automatically built in all cities where it is buildable", "Only available <with [Churchill bonus]>", "Only available <in [Coastal] cities>", "Only available <in cities with a [Hydro Plant]>", "Destroyed when the city is captured", "Unsellable", "Cannot be purchased", "Will not be displayed in Civilopedia"]
+},
+{
+  "name": "Churchill Solar Plant",
+  "cost": 1,
+  "specialistSlots": {"Engineer": 1},
+  "uniques": ["Automatically built in all cities where it is buildable", "Only available <with [Churchill bonus]>", "Only available <in [Coastal] cities>", "Only available <in cities with a [Solar Plant]>", "Destroyed when the city is captured", "Unsellable", "Cannot be purchased", "Will not be displayed in Civilopedia"]
+},
+{
+  "name": "Churchill Nuclear Plant",
+  "cost": 1,
+  "specialistSlots": {"Engineer": 1},
+  "uniques": ["Automatically built in all cities where it is buildable", "Only available <with [Churchill bonus]>", "Only available <in [Coastal] cities>", "Only available <in cities with a [Nuclear Plant]>", "Destroyed when the city is captured", "Unsellable", "Cannot be purchased", "Will not be displayed in Civilopedia"]
 },
 {
   "name": "Righteousness (Harun Al Rashid)",
@@ -1132,7 +1185,7 @@
   "replacementTextForUniques": "[+1 [Happiness] in every city following a religion]
 [+2 [Gold] in every city connected to the capital following a religion before founding a religion]
 [Religious buildings are maintenance-free and yield 2x [Gold] instead of [Faith]]
-[+6 [Faith] in the capital starting from the Modern era before founding a religion]
+[+6 [Faith] in the capital starting from the Industrial era before founding a religion]
 [May buy one religion-unique building (Cathedral, Monastery, Mosque, Pagoda)  per city with [Gold] starting from the Renaissance era]",
   "uniques": ["Unsellable", "Only available <without [Leader limit]>", "Provides [1] [Leader limit]",
   "[+1 Happiness] [in all cities] <in cities with a [major] religion>",
@@ -1144,7 +1197,7 @@
   "[-2 Faith, +4 Gold] from every [Monastery]",
   "[-3 Faith, +6 Gold] from every [Mosque]",
   "[-2 Faith, +4 Gold] from every [Pagoda]",
-  "[+6 Faith] [in capital] <starting from the [Modern era]> <before founding a religion>",
+  "[+6 Faith] [in capital] <starting from the [Industrial era]> <before founding a religion>",
   "May buy [Cathedral] buildings with [Gold] [in all cities] <starting from the [Renaissance era]> <without [Religion building limit]>",
   "May buy [Monastery] buildings with [Gold] [in all cities] <starting from the [Renaissance era]> <without [Religion building limit]>",
   "May buy [Mosque] buildings with [Gold] [in all cities] <starting from the [Renaissance era]> <without [Religion building limit]>",
